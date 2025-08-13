@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #ffffff;
+}
+
+.wrapper {
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #2f3249;
+  padding: 30px;
+  border-radius: 30px;
+  color: white;
+  text-align: center;
+}
+
+/* Top Buttons */
+.top-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.top-buttons button {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Images */
+.images {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.images img {
+  width: 300px;
+  height: 150px;
+  border: 2px solid orange;
+  object-fit: cover;
+}
+
+/* Center Button */
+.center-button {
+  margin-bottom: 30px;
+}
+
+.center-button button {
+  background-color: black;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Text boxes */
+.text-section {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.text-box {
+  background-color: red;
+  color: black;
+  padding: 15px;
+  width: 300px;
+  border-radius: 20px;
+  background-clip: padding-box;
+  font-size: 14px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.text-box::first-line {
+  color: lime;
+}
